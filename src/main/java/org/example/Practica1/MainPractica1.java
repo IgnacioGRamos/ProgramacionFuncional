@@ -9,7 +9,7 @@ import java.util.stream.Collectors;
 public class MainPractica1 {
     public static void main(String[] args) {
 
-        System.out.println("Practica 1");
+        System.out.println("\nPractica 1\n");
 
         List<Alumno> alumnos = new ArrayList<>();
 

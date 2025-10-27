@@ -9,7 +9,7 @@ public class MainPractica2 {
 
     public static void main(String[] args) {
 
-        System.out.println("Practica 2");
+        System.out.println("\nPractica 2\n");
 
         List<Producto> productos = List.of(
                 new Producto("Laptop", "Electrónica", 1200.00, 10),

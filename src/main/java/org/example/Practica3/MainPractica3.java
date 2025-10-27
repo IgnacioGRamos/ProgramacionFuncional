@@ -8,7 +8,7 @@ import java.util.stream.Collectors;
 public class MainPractica3 {
 
     public static void main(String[] args) {
-        System.out.println("Practica 3");
+        System.out.println("\nPractica 3\n");
 
         List<Libro> libros = List.of(
             new Libro("El Quijote", "Miguel de Cervantes", 863, 19.99),
